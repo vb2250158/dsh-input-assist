@@ -1,3 +1,8 @@
+## 0.13.5
+
+- Support the Windows source Web of DSH 0.3.0-rc.2. Build against a single Core SDK, Cordis 4.2 and React 19. The installed plugin uses the host's LLM and settings services.
+- 支持 DSH 0.3.0-rc.2 的 Windows 源码 Web。构建使用同一代 Core SDK、Cordis 4.2 与 React 19，安装后由宿主提供模型和设置服务。
+
 ## 0.13.4 (2026-11-07)
 
 - Align published development SDK and loader dependencies so a clean Git `prepare` can build the declared Host and Web client instead of failing npm peer resolution. Keep the existing completion behavior and settings; source-Web installations use the Host-owned SDK resolution.
