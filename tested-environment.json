@@ -1,20 +1,12 @@
 {
   "schemaVersion": 1,
   "candidate": {
-    "pluginVersion": "0.13.5",
-    "coreVersion": "0.3.0-rc.2",
-    "coreSourceCommit": "c2cdf419bb3a33e21dccc0879a1072cc2f5e9ac1",
+    "pluginVersion": "0.13.6",
+    "coreVersion": "0.3.0-rc.3",
+    "coreSourceCommit": "9faf67aea7a76d6e9d82cb59a89c414c91277b95",
     "cordis": "4.2.0",
     "mode": "source-web",
-    "status": "The Windows source-Web profile served the built assets. The native composer opened Input Assist settings using the companion model selector. The isolated host shut down normally.",
-    "testEvidence": {
-      "tests": 157,
-      "actualCordisMountUnload": true,
-      "currentCoreArtifactTypes": true,
-      "cleanNpmDependencyResolution": true,
-      "sourceWebBrowser": true,
-      "formalWrites": false
-    }
+    "status": "The current check covers package tests and installation with the plugin disabled. Browser results apply to the preceding release."
   },
   "runtime": {
     "platform": "win32",
@@ -30,5 +22,21 @@
   },
   "formal": {
     "status": "Formal installation and business QA belong to the maintenance coordinator; source checks do not assert formal delivery"
+  },
+  "previousBrowserAcceptance": {
+    "pluginVersion": "0.13.5",
+    "coreVersion": "0.3.0-rc.2",
+    "coreSourceCommit": "c2cdf419bb3a33e21dccc0879a1072cc2f5e9ac1",
+    "cordis": "4.2.0",
+    "mode": "source-web",
+    "status": "The Windows source-Web profile served the built assets. The native composer opened Input Assist settings using the companion model selector. The isolated host shut down normally.",
+    "testEvidence": {
+      "tests": 157,
+      "actualCordisMountUnload": true,
+      "currentCoreArtifactTypes": true,
+      "cleanNpmDependencyResolution": true,
+      "sourceWebBrowser": true,
+      "formalWrites": false
+    }
   }
 }

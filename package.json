@@ -1,6 +1,6 @@
 {
   "name": "dsh-input-assist",
-  "version": "0.13.5",
+  "version": "0.13.6",
   "description": "Complete input with an independently configured model, reference context, streaming suggestions and cancellation.",
   "type": "module",
   "main": "lib/native-host.js",
@@ -88,8 +88,8 @@
   "peerDependencies": {
     "@deepseek-ai/cordis": "~4.0.6-alpha.2 || ~4.1.0 || 4.2.0",
     "react": "^18.2.0 || 19.3.1",
-    "@deepseek-ai/dsh-llm": "0.2.2-rc.1 || 0.3.0-rc.2",
-    "@deepseek-ai/dsh-settings": "0.2.2-rc.1 || 0.3.0-rc.2",
+    "@deepseek-ai/dsh-llm": "0.2.2-rc.1 || 0.3.0-rc.2 || 0.3.0-rc.3",
+    "@deepseek-ai/dsh-settings": "0.2.2-rc.1 || 0.3.0-rc.2 || 0.3.0-rc.3",
     "@deepseek-ai/schemastery": "~3.19.0 || 3.20.0"
   },
   "devDependencies": {

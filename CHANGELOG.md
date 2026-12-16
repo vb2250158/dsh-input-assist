@@ -1,3 +1,8 @@
+## 0.13.6 (2026-12-17)
+
+- Allow the host services from DSH 0.3.0-rc.3 on Windows Web.
+- Windows Web 允许使用 DSH 0.3.0-rc.3 提供的宿主服务。
+
 ## 0.13.5
 
 - Support the Windows source Web of DSH 0.3.0-rc.2. Build against a single Core SDK, Cordis 4.2 and React 19. The installed plugin uses the host's LLM and settings services.
