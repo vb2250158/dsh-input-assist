@@ -1,6 +1,6 @@
 # dsh-input-assist
 
-The 0.13.6 target is Windows x64, Node 24.22.3, source-Web DSH 0.3.0-rc.3 and the Host's Cordis 4.2.0. Published build dependencies form one consistent SDK generation; source-Web runtime resolution must use the Host's SDK instead of a nested plugin copy. Completion behavior and user configuration are unchanged. See [tested-environment.json](tested-environment.json) for the verification scope; this fork does not maintain an older-Host or cross-platform test matrix. The current Host already provides the native completion and ignorable event interfaces: do not apply the historical Host patch to it.
+The 0.13.7 target is Windows x64, Node 24.22.3, source-Web DSH 0.3.0-rc.4 and the Host's Cordis 4.2.0. Published build dependencies form one consistent SDK generation; source-Web runtime resolution must use the Host's SDK instead of a nested plugin copy. Completion behavior and user configuration are unchanged. See [tested-environment.json](tested-environment.json) for the verification scope; this fork does not maintain an older-Host or cross-platform test matrix. The current Host already provides the native completion and ignorable event interfaces: do not apply the historical Host patch to it.
 
 Maintenance version 0.13.2 integrates the upstream 0.8.0 legacy FIM settings and mid-sentence Tab acceptance fixes. The default entry remains native completion; reference context, shared preferences and request history remain unchanged.
 

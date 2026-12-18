@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "candidate": {
-    "pluginVersion": "0.13.6",
-    "coreVersion": "0.3.0-rc.3",
-    "coreSourceCommit": "9faf67aea7a76d6e9d82cb59a89c414c91277b95",
+    "pluginVersion": "0.13.7",
+    "coreVersion": "0.3.0-rc.4",
+    "coreSourceCommit": "9e7a0955611d0ce6ad198b8b750cbb90ee1d120b",
     "cordis": "4.2.0",
     "mode": "source-web",
-    "status": "The current check covers package tests and installation with the plugin disabled. Browser results apply to the preceding release."
+    "status": "Package tests and host compatibility checks cover this candidate. Browser results apply to 0.13.5."
   },
   "runtime": {
     "platform": "win32",
