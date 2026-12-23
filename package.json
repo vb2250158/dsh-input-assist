@@ -1,6 +1,6 @@
 {
   "name": "dsh-input-assist",
-  "version": "0.13.7",
+  "version": "0.13.8",
   "description": "Complete input with an independently configured model, reference context, streaming suggestions and cancellation.",
   "type": "module",
   "main": "lib/native-host.js",
@@ -86,11 +86,11 @@
     "zod": "^4.4.3"
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "~4.0.6-alpha.2 || ~4.1.0 || 4.2.0",
+    "@deepseek-ai/cordis": "~4.0.6-alpha.2 || ~4.1.0 || 4.2.0 || 4.2.2-alpha.1",
     "react": "^18.2.0 || 19.3.1",
-    "@deepseek-ai/dsh-llm": "0.2.2-rc.1 || 0.3.0-rc.2 || 0.3.0-rc.3 || 0.3.0-rc.4",
-    "@deepseek-ai/dsh-settings": "0.2.2-rc.1 || 0.3.0-rc.2 || 0.3.0-rc.3 || 0.3.0-rc.4",
-    "@deepseek-ai/schemastery": "~3.19.0 || 3.20.0"
+    "@deepseek-ai/dsh-llm": "0.2.2-rc.1 || 0.3.0-rc.2 || 0.3.0-rc.3 || 0.3.0-rc.4 || 0.4.0-alpha.1",
+    "@deepseek-ai/dsh-settings": "0.2.2-rc.1 || 0.3.0-rc.2 || 0.3.0-rc.3 || 0.3.0-rc.4 || 0.4.0-alpha.1",
+    "@deepseek-ai/schemastery": "~3.19.0 || 3.20.0 || 3.20.2-alpha.1"
   },
   "devDependencies": {
     "@deepseek-ai/cordis": "4.2.0",
