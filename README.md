@@ -1,6 +1,6 @@
 # dsh-input-assist
 
-0.13.8 的当前受测环境为 Windows x64、Node 24.22.3、DSH 0.4.0-alpha.1 源码 Web 与宿主的 Cordis 4.2.2-alpha.1。发行构建使用一组自洽的已发布 SDK；源码 Web 的官方运行依赖须对齐实际宿主，不能让插件内的第二份 SDK 遮蔽它。运行配置和补齐行为不变，验证范围见 [tested-environment.json](tested-environment.json)。不维护旧宿主或跨平台测试矩阵。
+0.13.9 的当前受测环境为 Windows x64、Node 24.22.3、DSH 0.4.0-alpha.1 源码 Web 与宿主的 Cordis 4.2.2-alpha.3。发行构建使用一组自洽的已发布 SDK；源码 Web 的官方运行依赖须对齐实际宿主，不能让插件内的第二份 SDK 遮蔽它。运行配置和补齐行为不变，验证范围见 [tested-environment.json](tested-environment.json)。不维护旧宿主或跨平台测试矩阵。
 
 本维护版 0.13.2 合入上游 0.8.0 的旧 FIM 设置页与句中 Tab 采纳修复；默认入口仍为独立原生补全，已有上下文选择、共享配置与历史记录行为保持不变。
 
