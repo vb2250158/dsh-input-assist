@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "candidate": {
-    "pluginVersion": "0.13.9",
-    "coreVersion": "0.4.0-alpha.1",
-    "coreSourceCommit": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4",
-    "cordis": "4.2.2-alpha.3",
+    "pluginVersion": "0.13.10",
+    "coreVersion": "0.4.0-alpha.2",
+    "coreSourceCommit": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0",
+    "cordis": "4.2.2-alpha.4",
     "mode": "source-web",
     "status": "Windows source Web compatibility target. Deployment is verified separately."
   },
