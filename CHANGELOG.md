@@ -1,3 +1,8 @@
+## 0.13.11 (2026-12-26)
+
+- 兼容目标：Cordis 4.3.0、DSH 0.4.0-rc.1、Schemastery 3.21.0。保留已有版本范围，验证待完成。
+- Compatibility target: Cordis 4.3.0, DSH 0.4.0-rc.1, Schemastery 3.21.0. Existing version ranges remain; validation is pending.
+
 ## 0.13.10 (2026-12-26)
 
 - 安装清单增加对 DSH 0.4.0-alpha.2、Cordis 4.2.2-alpha.4、Schemastery 3.20.2-alpha.4 的支持，原有版本范围保持不变。

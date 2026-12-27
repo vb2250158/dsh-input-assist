@@ -25,3 +25,5 @@ Pinned history search and filters cover all, complete, cancelled, errors and no 
 ## Display language
 
 Plugin list names and descriptions follow the DSH Chinese or English language setting.
+
+> Version 0.13.11 targets DSH 0.4.0-rc.1 (upstream a27af8b2726eccfcbdbffc1c79b5100248bb81bc); validation and deployment are pending.
