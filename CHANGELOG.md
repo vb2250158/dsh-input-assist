@@ -1,3 +1,8 @@
+## 0.13.12 (2026-12-29)
+
+- 扩展兼容范围，新增 Cordis 4.3.1-alpha.1、DSH 0.4.1-alpha.1、Schemastery 3.21.1-alpha.1。
+- Add Cordis 4.3.1-alpha.1, DSH 0.4.1-alpha.1, Schemastery 3.21.1-alpha.1 to the supported version ranges.
+
 ## 0.13.11 (2026-12-26)
 
 - 兼容目标：Cordis 4.3.0、DSH 0.4.0-rc.1、Schemastery 3.21.0。保留已有版本范围，验证待完成。
